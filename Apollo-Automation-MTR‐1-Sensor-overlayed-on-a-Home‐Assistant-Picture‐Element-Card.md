@@ -1,17 +1,19 @@
-# MTR-1
-Apollo Automation MTR-1 Sensor overlayed on a Home-Assistant Picture-Element Card
+# Apollo Automation MTR-1 Sensor overlayed on a Home-Assistant Picture-Element Card
 
-<img width="150" alt="image" src="https://github.com/user-attachments/assets/dab6f451-cb78-4b32-968a-cc89df338451">
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/dab6f451-cb78-4b32-968a-cc89df338451">
 
 Based on Apollo Automation Wiki document: <a>https://wiki.apolloautomation.com/books/mtr-1-ImK/page/zone-configuration-using-hlkradartool-app</a>
 
-Using custom cards:
+**Using custom cards:**
   <li>Plotly Graph:  <a>https://github.com/dbuezas/lovelace-plotly-graph-card</a></li>
   <li>Card-mod 3:  <a>https://github.com/thomasloven/lovelace-card-mod</a> - This will enable you to remove the box-shadow that is around the whole chart</li>
-  
+<BR>
+
+**Full code:** [https://github.com/smurf12345/home-assistant/blob/main/MTR-1.yaml](https://github.com/smurf12345/home-assistant/blob/main/MTR-1.yaml)
     
-Subset of main code below to highlight the changes needed to overlay on picture element card the following:
+**Subset of main code below to highlight the changes needed to overlay on picture element card:**
 <li>Use left, top, transform, rotate, scale to orientate your plotly-graph chart based on the positioning of your MTR-1 sensor in the room.  In this example, the sensor is in the right bottom corner of the room.</li>
+<li>Use the custom card_mod to remove the box-shadow that surrounds the whole Plotly graph
 <li>To make the chart background and grid transparent, set the bgcolor to transparent.  This can be done by setting the rgba to 0 in the last postion.
 <li>Change the height to match your floorplan and size
 <li>Set showlegend to false</li>
@@ -29,6 +31,11 @@ elements:
       top: 60%
       transform: rotate(135deg) scale(2)
       transform-origin: center
+    card_mod:
+      style: |
+        ha-card {
+          box-shadow: none;
+        }
     layout:
       paper_bgcolor: rgba(0, 0, 0, 0.0)
       plot_bgcolor: rgba(100, 0, 0, 0.0)
