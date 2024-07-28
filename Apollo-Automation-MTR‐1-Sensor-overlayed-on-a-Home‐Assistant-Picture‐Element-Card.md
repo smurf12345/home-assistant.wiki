@@ -1,27 +1,41 @@
-# Apollo Automation MTR-1 Sensor overlayed on a Home-Assistant Picture-Element Card
-
+<h1>Apollo MTR-1 Sensor Overlay on a Home-Assistant Picture-Element Card</h1>
+<p>Based on the <a href="https://wiki.apolloautomation.com/books/mtr-1-ImK/page/zone-configuration-using-hlkradartool-app">Apollo Automation Wiki document</a></p>
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/dab6f451-cb78-4b32-968a-cc89df338451">
+<img width="200" alt="image" src="https://github.com/user-attachments/assets/b867ca6d-5f07-4c21-bcaa-1d25ae49ee59">
 
-Based on Apollo Automation Wiki document: <a>https://wiki.apolloautomation.com/books/mtr-1-ImK/page/zone-configuration-using-hlkradartool-app</a>
+## Hardware Sensor
+<li><a href="https://https://apolloautomation.com/products/mtr-1">Apollo Automation MTR-1 Multi-Target Radar Multisensor For Home Assistant (ld2450)<a></li>
 
-**Using custom cards:**
-  <li>Plotly Graph:  <a>https://github.com/dbuezas/lovelace-plotly-graph-card</a></li>
-  <li>Card-mod 3:  <a>https://github.com/thomasloven/lovelace-card-mod</a> - This will enable you to remove the box-shadow that is around the whole chart</li>
-<BR>
 
-**Full code:** [https://github.com/smurf12345/home-assistant/blob/main/MTR-1.yaml](https://github.com/smurf12345/home-assistant/blob/main/MTR-1.yaml)
-    
-**Subset of main code below to highlight the changes needed to overlay on picture element card:**
-<li>Use left, top, transform, rotate, scale to orientate your plotly-graph chart based on the positioning of your MTR-1 sensor in the room.  In this example, the sensor is in the right bottom corner of the room.</li>
-<li>Use the custom card_mod to remove the box-shadow that surrounds the whole Plotly graph
-<li>To make the chart background and grid transparent, set the bgcolor to transparent.  This can be done by setting the rgba to 0 in the last postion.
-<li>Change the height to match your floorplan and size
-<li>Set showlegend to false</li>
-<li>Change margin to zero
-<li>Add gridcolor and zerolinecolor to xaxis and yaxis so you can set transparency to 0
-<li>For each entity target add color to control color and transparency</li>
-<li>For each entity zone add fillcolor and line color to control color and transparency of zone box</li>
-<li>For the coverage entity, add fillcolor and line color to control color and transparency of mmwave sensor coverage area </li>
+
+<h2>Using Custom Cards</h2>
+<ul>
+  <li><b>Plotly Graph</b>: <a href="https://github.com/dbuezas/lovelace-plotly-graph-card">GitHub - lovelace-plotly-graph-card</a></li>
+  <li><b>Card-mod 3</b>: <a href="https://github.com/thomasloven/lovelace-card-mod">GitHub - lovelace-card-mod</a> - This will enable you to remove the box-shadow that is around the whole chart.</li>
+</ul>
+
+<h2>Full Code</h2>
+<p><a href="https://github.com/smurf12345/home-assistant/blob/main/MTR-1.yaml">Full code available on GitHub</a></p>
+Note: Code modified to show feet instead of meters
+
+<h2>Subset of Main Code</h2>
+<p>This subset highlights the changes needed to overlay on a picture element card:</p>
+<ul>
+  <li>Use <code>left</code>, <code>top</code>, <code>transform</code>, <code>rotate</code>, <code>scale</code> to orient your Plotly-graph chart based on the positioning of your MTR-1 sensor in the room. In this example, the sensor is in the bottom right corner of the room.</li>
+  <li>Use the custom <code>card_mod</code> to remove the box-shadow that surrounds the whole Plotly graph.</li>
+  <li>To make the chart background and grid transparent, set the <code>bgcolor</code> to transparent by setting the <code>rgba</code> to 0 in the last position.</li>
+  <li>Change the <code>height</code> to match your floorplan and size.</li>
+  <li>Set <code>showlegend</code> to false.</li>
+  <li>Change margin to zero.</li>
+  <li>Add <code>gridcolor</code> and <code>zerolinecolor</code> to <code>xaxis</code> and <code>yaxis</code> so you can set transparency to 0.
+    <ul>
+      <li>If your target/zones are on the opposite side you expect, flip the x-axis <code>range</code> with negative numbers first.</li>
+    </ul>
+  </li>
+  <li>For each entity target, add <code>color</code> to control color and transparency.</li>
+  <li>For each entity zone, add <code>fillcolor</code> and <code>line color</code> to control the color and transparency of the zone box.</li>
+  <li>For the coverage entity, add <code>fillcolor</code> and <code>line color</code> to control color and transparency of the mmWave sensor coverage area.</li>
+</ul>
 
 ```
 elements:
@@ -116,3 +130,5 @@ elements:
           width: 1
           dash: dot
 ```
+<h2>Work In Progress</h2>
+* I would like to figure out how to remove the target if it is at zero position.  Meaning nothing detected, don't show dot.
