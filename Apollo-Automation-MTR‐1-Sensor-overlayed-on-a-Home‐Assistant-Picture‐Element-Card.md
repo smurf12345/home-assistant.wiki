@@ -4,7 +4,7 @@
 <img width="200" alt="image" src="https://github.com/user-attachments/assets/b867ca6d-5f07-4c21-bcaa-1d25ae49ee59">
 
 ## Hardware Sensor
-<li><a href="https://https://apolloautomation.com/products/mtr-1">Apollo Automation MTR-1 Multi-Target Radar Multisensor For Home Assistant (ld2450)<a></li>
+<li><a href="https://apolloautomation.com/products/mtr-1">Apollo Automation MTR-1 Multi-Target Radar Multisensor For Home Assistant (ld2450)<a></li>
 
 
 
