@@ -1,4 +1,4 @@
-Ultrasonic sensors to detect if a car is in the garage stall by measuring the distance from the sensor to the floor. Sensor mounted on the bottom of the garage opener motor housing pointing down to the floor.  If the distance is greater than X, then a car is in the garage. If so, one can show the image of the car or not show it if it isn't in the garage on a picture-elements card / floor plan.
+Ultrasonic sensors to detect if a car is in the garage stall by measuring the distance from the sensor to the floor. Sensor mounted on the bottom of the garage opener motor housing pointing down to the floor (esp32 tucked into light housing).  If the distance is greater than X, then a car is in the garage. If so, one can show the image of the car or not show it if it isn't in the garage on a picture-elements card / floor plan.
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/b2a4df6c-aa06-46d0-8261-6f71d8e9a4f3">
 
@@ -6,6 +6,8 @@ Ultrasonic sensors to detect if a car is in the garage stall by measuring the di
 # Hardware
 * Ultrasonic Module HC-SR04 Sensor
 * ESP-WROOM-32 ESP32 ESP-32S Development Board
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/b8b4e720-d3a5-4eed-bb2e-aa4a11359fb8">
+
 
 # Main Code
 [Full code available on GitHub](https://github.com/smurf12345/home-assistant/blob/main/garage-ultrasonic-sensor.yaml)
