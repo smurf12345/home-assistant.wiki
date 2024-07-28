@@ -1,7 +1,7 @@
 <h1>Apollo MTR-1 Sensor Overlay on a Home-Assistant Picture-Element Card</h1>
 <p>Based on the <a href="https://wiki.apolloautomation.com/books/mtr-1-ImK/page/zone-configuration-using-hlkradartool-app">Apollo Automation Wiki document</a></p>
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/dab6f451-cb78-4b32-968a-cc89df338451">
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/b867ca6d-5f07-4c21-bcaa-1d25ae49ee59">
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/8d52fc9a-c1a8-4ea0-8a8f-91593af90f98">
+
 
 ## Hardware Sensor
 <a href="https://apolloautomation.com/products/mtr-1">Apollo Automation MTR-1 Multi-Target Radar Multisensor For Home Assistant (ld2450)<a>
