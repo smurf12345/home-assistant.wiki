@@ -1,0 +1,15 @@
+# Home-Assistant In-Wall Touchscreen Dashboard
+
+![image](https://github.com/user-attachments/assets/fa6a1093-1dcb-4e5f-9a52-b0fa63c1151e)
+
+## Hardware
+* Elo Touch 2703LM (E125114) 27" 1080p Full Touchscreen LED LCD Monitor
+* Beelink Mini S12 Pro Mini PC
+
+## Integrations
+* Hass.Agent ([Hass.Agent](https://github.com/LAB02-Research/HASS.Agent-Integration)) - Allows Home-Assistant to control remote computer, send notifications, creates sensors for computer, etc
+* Wallpanel ([lovelace-wallpanel](https://github.com/j-a-n/lovelace-wallpanel)) - Screensaver/slideshow for when screen is not in use
+* Lovelace Card Mod ([lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod)) - Allows for fine tuning CSS layout
+* Week Planner Card ([week-planner-card](https://github.com/FamousWolf/week-planner-card)) - Calendar Events
+
+
