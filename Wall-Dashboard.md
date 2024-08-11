@@ -11,6 +11,7 @@
 * Wallpanel ([lovelace-wallpanel](https://github.com/j-a-n/lovelace-wallpanel)) - Screensaver/slideshow for when screen is not in use
 * Lovelace Card Mod ([lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod)) - Allows for fine tuning CSS layout
 * Week Planner Card ([week-planner-card](https://github.com/FamousWolf/week-planner-card)) - Calendar Events
+* Browswer_mod ([hass-browser_mod](https://github.com/thomasloven/hass-browser_mod)) - Allow Home-Assistant to control remote browsers
 
 ## Mods
 * Make toolbar at top transparent by adding to themes<br>
