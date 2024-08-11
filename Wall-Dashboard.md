@@ -12,4 +12,9 @@
 * Lovelace Card Mod ([lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod)) - Allows for fine tuning CSS layout
 * Week Planner Card ([week-planner-card](https://github.com/FamousWolf/week-planner-card)) - Calendar Events
 
+## Mods
+* Make toolbar at top transparent by adding to themes<br>
+`   app-header-background-color: "transparent"`  
+`   app-header-text-color: "white"`
+
 
