@@ -18,4 +18,10 @@
 `   app-header-background-color: "transparent"`  
 `   app-header-text-color: "white"`
 
+## Windows 11
+* Chrome Browser Full Screen At Startup
+* Modify Chrome shortcut: "C:\Program Files\Google\Chrome\Application\chrome_proxy.exe" <ha url here> --start-fullscreen
+* Copy short cut to Windows startup folder: "C:\Users\<user here>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
+* For now, now using kiosk mode as it is too locked down
+
 
