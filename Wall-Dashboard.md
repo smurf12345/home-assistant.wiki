@@ -22,6 +22,8 @@
 * Chrome Browser Full Screen At Startup
 * Modify Chrome shortcut: "C:\Program Files\Google\Chrome\Application\chrome_proxy.exe" <ha url here> --start-fullscreen
 * Copy short cut to Windows startup folder: "C:\Users\<user here>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
-* For now, now using kiosk mode as it is too locked down
+* For now, not using Windows kiosk mode / assigned as it is too locked down.
+
+## Customized -*-6Lovelace Card YAML Configurations can be found in Github code section ([Lovelace Cards](https://github.com/smurf12345/home-assistant) 
 
 
