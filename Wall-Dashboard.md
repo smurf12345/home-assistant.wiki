@@ -1,6 +1,8 @@
 # Home-Assistant In-Wall Touchscreen Dashboard
 
 ![image](https://github.com/user-attachments/assets/fa6a1093-1dcb-4e5f-9a52-b0fa63c1151e)
+<img width="752" alt="image" src="https://github.com/user-attachments/assets/d782f108-0ca8-4751-bc8d-bd8eac932f9c">
+
 
 ## Hardware
 * Elo Touch 2703LM (E125114) 27" 1080p Full Touchscreen LED LCD Monitor
