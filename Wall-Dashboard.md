@@ -24,6 +24,7 @@
 * Copy short cut to Windows startup folder: "C:\Users\<user here>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
 * For now, not using Windows kiosk mode / assigned as it is too locked down.
 
-## Customized - Lovelace Card YAML Configurations can be found in Github code section ([Lovelace Cards](https://github.com/smurf12345/home-assistant) 
+## Customizations
+* Lovelace Card YAML Configurations can be found in Github code section ([Lovelace Cards](https://github.com/smurf12345/home-assistant))
 
 
