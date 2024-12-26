@@ -18,7 +18,8 @@
 `   app-header-background-color: "transparent"`  
 `   app-header-text-color: "white"`
 
-## Windows 11 (Note: Windows ended up sitting at 90-100% CPU with one video feed on a N100 processor.  Abandoned Windows in favor Linux at reduced this to 45-50%)
+## Windows 11
+Note: Windows ended up sitting at 90-100% CPU with one video feed on a N100 processor.  Abandoned Windows in favor Linux at reduced this to 45-50%
 * Chrome Browser Full Screen At Startup
 * Modify Chrome shortcut: "C:\Program Files\Google\Chrome\Application\chrome_proxy.exe" <ha url here> --start-fullscreen
 * Copy short cut to Windows startup folder: "C:\Users\<user here>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
