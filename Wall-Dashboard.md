@@ -18,11 +18,32 @@
 `   app-header-background-color: "transparent"`  
 `   app-header-text-color: "white"`
 
-## Windows 11
+## Windows 11 (Note: Windows ended up sitting at 90-100% CPU with one video feed on a N100 processor.  Abandoned Windows in favor Linux at reduced this to 45-50%)
 * Chrome Browser Full Screen At Startup
 * Modify Chrome shortcut: "C:\Program Files\Google\Chrome\Application\chrome_proxy.exe" <ha url here> --start-fullscreen
 * Copy short cut to Windows startup folder: "C:\Users\<user here>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
 * For now, not using Windows kiosk mode / assigned as it is too locked down.
+
+## Ubuntu Desktop 24.04
+* Need to figure out a good way around unlocking the keychain when using autologin.  This prevents remote access where it can't open up the encrypted password for remote access and generates a random new one very time it boots.  TBD...
+* Enable autologin
+* Firefox Full Screen Kiosk Mode at Startup
+* Go-Hass-Agent App (similar to HASS.Agent) - Provides sensors and controls to Home-Assistant. Add to Startup Apps with custom entry (~/.config/autostart/ go-hass-agent.desktop)
+```
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=go-hass-agent
+Comment=A Home Assistant, native app for desktop/laptop devices.
+Path=/usr/bin
+Exec=go-hass-agent run
+Icon=go-hass-agent
+Terminal=false
+Categories=System;Monitor;TrayIcon;
+StartupNotify=true
+Keywords=home;assistant;hass;
+OnlyShowIn=GNOME;XFCE;KDE;
+```
 
 ## Customizations
 * Lovelace Card YAML Configurations can be found in Github code section ([Lovelace Cards](https://github.com/smurf12345/home-assistant))
