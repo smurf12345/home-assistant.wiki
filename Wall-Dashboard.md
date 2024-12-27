@@ -26,6 +26,7 @@ Note: Windows ended up sitting at 90-100% CPU with one video feed on a N100 proc
 * For now, not using Windows kiosk mode / assigned as it is too locked down.
 
 ## Ubuntu Desktop 24.04
+Note: Abandoned this for Debian without desktop environment for simplicity and low overhead.
 * Need to figure out a good way around unlocking the keychain when using autologin.  This prevents remote access where it can't open up the encrypted password for remote access and generates a random new one very time it boots.  TBD...
 * Enable autologin
 * Firefox Full Screen Kiosk Mode at Startup
@@ -45,6 +46,15 @@ StartupNotify=true
 Keywords=home;assistant;hass;
 OnlyShowIn=GNOME;XFCE;KDE;
 ```
+
+## Debian 12 Without Desktop Environment 
+This is a low overhead method without running a full desktop environment for what is ultimately a view of a single webpage.
+* Based on work from: [HA-Chromium-Kiosk](https://github.com/kunaalm/HA-Chromium-Kiosk)
+* I wasn't able to get go-hass-agent working the way I wanted it, so implemented my on Bash script  to publish/subscribe to MQTT message
+to control the Kiosk:
+   * DDCUtil (`sudo apt install ddcutil`) to control monitor (same as using the physical buttons on the monitor). Control Monitor sleep/wake state, brightness, color temperature, volume, etc.
+   * Bash Script: [wallboard-listener.sh](https://github.com/smurf12345/home-assistant/blob/main/kiosk-wallboard/wallboard-listener.sh)
+   * Home-Assistant Entity Configuration Yaml: [configuration.yaml](https://github.com/smurf12345/home-assistant/blob/main/kiosk-wallboard/configuration.yaml)
 
 ## Customizations
 * Lovelace Card YAML Configurations can be found in Github code section ([Lovelace Cards](https://github.com/smurf12345/home-assistant))
