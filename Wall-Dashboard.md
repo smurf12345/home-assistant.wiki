@@ -18,19 +18,19 @@
 `   app-header-background-color: "transparent"`  
 `   app-header-text-color: "white"`
 
-## Windows 11
-Note: Windows ended up sitting at 90-100% CPU with one video feed on a N100 processor.  Abandoned Windows in favor Linux at reduced this to 45-50%
-* Chrome Browser Full Screen At Startup
-* Modify Chrome shortcut: "C:\Program Files\Google\Chrome\Application\chrome_proxy.exe" <ha url here> --start-fullscreen
-* Copy short cut to Windows startup folder: "C:\Users\<user here>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"
-* For now, not using Windows kiosk mode / assigned as it is too locked down.
+## ~~Windows 11~~
+~~Note: Windows ended up sitting at 90-100% CPU with one video feed on a N100 processor.  Abandoned Windows in favor Linux at reduced this to 45-50%~~
+* ~~Chrome Browser Full Screen At Startup~~
+* ~~Modify Chrome shortcut: "C:\Program Files\Google\Chrome\Application\chrome_proxy.exe" <ha url here> --start-fullscreen~~
+* ~~Copy short cut to Windows startup folder: "C:\Users\<user here>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup"~~
+* ~~For now, not using Windows kiosk mode / assigned as it is too locked down.~~
 
-## Ubuntu Desktop 24.04
-Note: Abandoned this for Debian without desktop environment for simplicity and low overhead.
-* Need to figure out a good way around unlocking the keychain when using autologin.  This prevents remote access where it can't open up the encrypted password for remote access and generates a random new one very time it boots.  TBD...
-* Enable autologin
-* Firefox Full Screen Kiosk Mode at Startup
-* Go-Hass-Agent App (similar to HASS.Agent) - Provides sensors and controls to Home-Assistant. Add to Startup Apps with custom entry (~/.config/autostart/ go-hass-agent.desktop)
+## ~~Ubuntu Desktop 24.04~~
+~~Note: Abandoned this for Debian without desktop environment for simplicity and low overhead.~~
+* ~~Need to figure out a good way around unlocking the keychain when using autologin.  This prevents remote access where it can't open up the encrypted~~ password for remote access and generates a random new one very time it boots.  TBD...
+* ~~Enable autologin~~
+* ~~Firefox Full Screen Kiosk Mode at Startup~~
+* ~~Go-Hass-Agent App (similar to HASS.Agent) - Provides sensors and controls to Home-Assistant. Add to Startup Apps with custom entry (~/.config/autostart/ go-hass-agent.desktop)~~
 ```
 [Desktop Entry]
 Type=Application
@@ -47,13 +47,15 @@ Keywords=home;assistant;hass;
 OnlyShowIn=GNOME;XFCE;KDE;
 ```
 
-## Debian 12 Without Desktop Environment 
+## Debian 12 using Chromium Without Desktop Environment 
 This is a low overhead method without running a full desktop environment for what is ultimately a view of a single webpage.
 * Based on work from: [HA-Chromium-Kiosk](https://github.com/kunaalm/HA-Chromium-Kiosk)
-* I wasn't able to get go-hass-agent working the way I wanted it, so implemented my on Bash script  to publish/subscribe to MQTT message
-to control the Kiosk:
+* I wasn't able to get go-hass-agent working the way I wanted it, so implemented a Bash script to publish/subscribe to MQTT message
+to control the Kiosk monitor and be able to put CPU to sleep when nobody is home or at night:
    * DDCUtil (`sudo apt install ddcutil`) to control monitor (same as using the physical buttons on the monitor). Control Monitor sleep/wake state, brightness, color temperature, volume, etc.
-   * Bash Script: [wallboard-listener.sh](https://github.com/smurf12345/home-assistant/blob/main/kiosk-wallboard/wallboard-listener.sh)
+   * Bash Script ran as a service:
+       * Bash Script: [wallboard-listener.sh](https://github.com/smurf12345/home-assistant/blob/main/kiosk-wallboard/wallboard-listener.sh)
+       * Service: [wallboard-listener.service](https://github.com/smurf12345/home-assistant/blob/main/kiosk-wallboard/wallboard-listener.service)
    * Home-Assistant Entity Configuration Yaml: [configuration.yaml](https://github.com/smurf12345/home-assistant/blob/main/kiosk-wallboard/configuration.yaml)
 
 ## Customizations
